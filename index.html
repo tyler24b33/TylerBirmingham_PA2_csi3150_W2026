@@ -12,7 +12,7 @@
     <h1>Welcome to the interactive Reveal What's that Animal UI</h1>
     <h2>Click on the buttons below to reveal the animal image</h2>
 
-  <!-- reset button and zoo-->
+  <!-- reset button and animal count -->
     <section class="resetSection">
         <button onclick="resetZoo()" id="resetZoo">Reset Zoo</button>
     </section>
@@ -26,24 +26,24 @@
     <div class="wrapper">
         <section class="catCard">
             <img class="animalImages" id="catImage" src="images/tabby-cat.jpg" style="display: none;" width="200px" height="250px;">
-            <button onclick="hideCat(); decreaseAnimals()" id=hidecatbtn style="display: none;" class="clicked">Hide Result</button>
+            <button onclick="hideCat()" id=hidecatbtn style="display: none;" class="clicked">Hide Result</button>
         </section>
 
         <section class="dogCard">
             <img class="animalImages" id="dogImage" src="images/dog.jpg" style="display: none;" width="200px" height="250px;">
-            <button onclick="hideDog(); decreaseAnimals()" id=hidedogbtn style="display: none;" class="clicked">Hide Result</button>
+            <button onclick="hideDog()" id=hidedogbtn style="display: none;" class="clicked">Hide Result</button>
         </section>
 
         <section class="cowCard">
             <img class="animalImages" id="cowImage" src="images/cow.jpg" style="display: none;" width="200px" height="250px;">
-            <button onclick="hideCow(); decreaseAnimals()" id=hidecowbtn style="display: none;" class="clicked">Hide Result</button>
+            <button onclick="hideCow()" id=hidecowbtn style="display: none;" class="clicked">Hide Result</button>
         </section>
     
     </div>
-        <section class=" reveaButtons">
-             <button onclick="showCat(); countAnimals()" id="revealCat" class="revealBtn">Reveal a CAT</button>
-             <button onclick="showDog(); countAnimals()"id="revealDog" class="revealBtn">Reveal a DOG</button>
-             <button onclick="showCow(); countAnimals()" id="revealCow" class="revealBtn">Reveal a COW</button>
+        <section class=" revealButtons">
+             <button onclick="showCat()" id="revealCat" class="revealBtn">Reveal a CAT</button>
+             <button onclick="showDog()" id="revealDog" class="revealBtn">Reveal a DOG</button>
+             <button onclick="showCow()" id="revealCow" class="revealBtn">Reveal a COW</button>
        </section>
 </body>
 </html>
